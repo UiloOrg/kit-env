@@ -58,7 +58,8 @@ export const getEnvInfo = (): EnvInfo => {
 };
 
 /** 是否为浏览器环境。 */
-export const isBrowser = (): boolean => typeof window !== 'undefined' && typeof document !== 'undefined';
+export const isBrowser = (): boolean =>
+  typeof window !== 'undefined' && typeof document !== 'undefined';
 
 /** 是否运行在 Electron 渲染进程。 */
 export const isElectron = (): boolean => getEnvInfo().electron;
