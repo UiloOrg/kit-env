@@ -1,5 +1,7 @@
 # @uilo/kit-env
 
+简体中文 | [English](https://github.com/UiloOrg/kit-env/blob/main/README.en.md)
+
 浏览器与容器环境识别：移动端、iOS / Android、微信、Electron、独立应用（PWA）与查询参数。
 
 ## 安装
