@@ -1,26 +1,26 @@
 # @uilo/kit-env
 
-简体中文 | [English](https://github.com/UiloOrg/kit-env/blob/main/README.en.md)
+English | [简体中文](https://github.com/UiloOrg/kit-env/blob/main/README.zh-CN.md)
 
-浏览器与容器环境识别：移动端、iOS / Android、微信、Electron、独立应用（PWA）与查询参数。
+Browser and container detection: mobile, iOS / Android, WeChat, Electron, standalone (PWA) and query params.
 
-## 安装
+## Install
 
 ```bash
 pnpm add @uilo/kit-env
 ```
 
-## 使用
+## Usage
 
 ```ts
 import { getEnvInfo, isMobile, isWeChat, getQueryParam } from '@uilo/kit-env';
 
 if (isMobile() && isWeChat()) {
-  // 微信内移动端分支
+  // mobile inside WeChat
 }
 const env = getQueryParam('__env');
 ```
 
-- `parseEnvInfo(ua, options)` 为纯函数，便于在非浏览器环境测试。
-- 粗指针（`pointer: coarse`）参与移动端判定，避免仅靠 UA 误判平板/触屏设备。
-- 不包含业务域名或部署环境判断；环境标识由调用方传入或读取查询参数。
+- `parseEnvInfo(ua, options)` is a pure function, easy to test outside a browser.
+- Coarse pointer (`pointer: coarse`) participates in mobile detection to avoid UA-only misclassification of tablets.
+- No business domains or deployment stages are baked in; callers pass stage identifiers or read query params.
