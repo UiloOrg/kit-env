@@ -4,6 +4,8 @@ English | [简体中文](https://github.com/UiloOrg/kit-env/blob/main/README.zh-
 
 Browser and container detection: mobile, iOS / Android, WeChat, Electron, standalone (PWA) and query params.
 
+- Documentation: [uilo.dev/components/kit-env](https://uilo.dev/components/kit-env)
+
 ## Install
 
 ```bash

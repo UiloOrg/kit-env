@@ -4,6 +4,8 @@
 
 浏览器与容器环境识别：移动端、iOS / Android、微信、Electron、独立应用（PWA）与查询参数。
 
+- 文档：[uilo.dev/zh-CN/components/kit-env](https://uilo.dev/zh-CN/components/kit-env)
+
 ## 安装
 
 ```bash
