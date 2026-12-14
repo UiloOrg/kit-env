@@ -13,10 +13,10 @@ English | [简体中文](https://github.com/UiloOrg/kit-env/blob/main/README.zh-
 
 Browser and container detection: mobile, iOS / Android, WeChat, Electron, standalone (PWA) and query params.
 
-- Category：Functions
-- Since：0.1.1
-- Repository：[UiloOrg/kit-env](https://github.com/UiloOrg/kit-env)
-- Documentation：[uilo.dev/components/kit-env](https://uilo.dev/components/kit-env)
+- Category: Functions
+- Since: 0.1.3
+- Repository: [UiloOrg/kit-env](https://github.com/UiloOrg/kit-env)
+- Documentation: [uiloorg.github.io/kit/components/kit-env](https://uiloorg.github.io/kit/components/kit-env)
 
 ## Install
 
