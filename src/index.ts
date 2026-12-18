@@ -42,18 +42,20 @@ export const parseEnvInfo = (userAgent: string, options: ParseEnvOptions = {}): 
   };
 };
 
+const matchesMedia = (query: string): boolean =>
+  typeof window !== 'undefined' &&
+  typeof window.matchMedia === 'function' &&
+  window.matchMedia(query).matches;
+
+const isStandaloneNavigator = (): boolean =>
+  typeof window !== 'undefined' &&
+  Boolean((window.navigator as Navigator & { standalone?: boolean }).standalone);
+
 /** 读取当前运行环境。 */
 export const getEnvInfo = (): EnvInfo => {
   const ua = typeof navigator === 'undefined' ? '' : navigator.userAgent;
-  const coarsePointer =
-    typeof window !== 'undefined' && window.matchMedia
-      ? window.matchMedia('(pointer: coarse)').matches
-      : false;
-  const standalone =
-    typeof window !== 'undefined'
-      ? window.matchMedia('(display-mode: standalone)').matches ||
-        Boolean((window.navigator as Navigator & { standalone?: boolean }).standalone)
-      : false;
+  const coarsePointer = matchesMedia('(pointer: coarse)');
+  const standalone = matchesMedia('(display-mode: standalone)') || isStandaloneNavigator();
   return parseEnvInfo(ua, { coarsePointer, standalone });
 };
 

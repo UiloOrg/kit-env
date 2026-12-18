@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import {
   getEnvInfo,
@@ -11,6 +11,12 @@ import {
   isWeChat,
   parseEnvInfo,
 } from '../src';
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+  vi.restoreAllMocks();
+  Reflect.deleteProperty(navigator, 'standalone');
+});
 
 const IOS_UA =
   'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1';
@@ -71,5 +77,47 @@ describe('环境快捷方法', () => {
   it('读取查询参数', () => {
     expect(getQueryParam('env', '?env=dev')).toBe('dev');
     expect(getQueryParam('missing', '?env=dev')).toBeNull();
+  });
+
+  it('matchMedia 不可用时安全回退', () => {
+    vi.stubGlobal('matchMedia', undefined);
+    const info = getEnvInfo();
+    expect(info.browser).toBe(true);
+    expect(info.mobile).toBe(false);
+    expect(info.standalone).toBe(false);
+  });
+
+  it('独立运行模式与 navigator.standalone 标记', () => {
+    vi.stubGlobal(
+      'matchMedia',
+      (query: string): MediaQueryList =>
+        ({
+          matches: query === '(display-mode: standalone)',
+          media: query,
+          onchange: null,
+          addListener: () => undefined,
+          removeListener: () => undefined,
+          addEventListener: () => undefined,
+          removeEventListener: () => undefined,
+          dispatchEvent: () => false,
+        }) as MediaQueryList,
+    );
+    expect(getEnvInfo().standalone).toBe(true);
+    vi.stubGlobal(
+      'matchMedia',
+      (query: string): MediaQueryList =>
+        ({
+          matches: false,
+          media: query,
+          onchange: null,
+          addListener: () => undefined,
+          removeListener: () => undefined,
+          addEventListener: () => undefined,
+          removeEventListener: () => undefined,
+          dispatchEvent: () => false,
+        }) as MediaQueryList,
+    );
+    Object.defineProperty(navigator, 'standalone', { configurable: true, value: true });
+    expect(isStandalone()).toBe(true);
   });
 });
