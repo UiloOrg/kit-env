@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-env/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改包内 `content/zh-CN.md` 后运行 `pnpm docs:gen`。
-
 浏览器与容器环境识别：移动端、iOS / Android、微信、Electron、独立应用（PWA）与查询参数。
 
 - 分类：函数

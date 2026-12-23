@@ -9,8 +9,6 @@
 
 English | [简体中文](https://github.com/UiloOrg/kit-env/blob/main/README.zh-CN.md)
 
-> Auto-generated. Edit `content/zh-CN.md` in this package, then run `pnpm docs:gen`.
-
 Browser and container detection: mobile, iOS / Android, WeChat, Electron, standalone (PWA) and query params.
 
 - Category: Functions
