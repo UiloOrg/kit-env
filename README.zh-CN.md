@@ -12,7 +12,6 @@
 浏览器与容器环境识别：移动端、iOS / Android、微信、Electron、独立应用（PWA）与查询参数。
 
 - 分类：函数
-- 起始版本：0.1.3
 - 仓库：[UiloOrg/kit-env](https://github.com/UiloOrg/kit-env)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/kit-env](https://uiloorg.github.io/kit/zh-CN/components/kit-env)
 
