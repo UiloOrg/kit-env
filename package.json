@@ -1,7 +1,7 @@
 {
   "name": "@uilo/kit-env",
   "version": "1.0.0",
-  "description": "Uilo 浏览器/容器环境识别工具",
+  "description": "Uilo browser and container environment detection utilities",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

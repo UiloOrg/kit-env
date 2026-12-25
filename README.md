@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/uilo-kit-lockup-dark.svg" />
-    <img src="./assets/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://uiloorg.github.io/kit/brand/uilo-kit-lockup-dark.svg" />
+    <img src="https://uiloorg.github.io/kit/brand/uilo-kit-lockup.svg" alt="Uilo Kit" width="168" />
   </picture>
 </p>
 
@@ -51,7 +51,7 @@ parseEnvInfo(userAgent: string, options?: ParseEnvOptions): EnvInfo
 | `userAgent` | `string`          | —       | —           |
 | `options?`  | `ParseEnvOptions` | `{}`    | —           |
 
-**Returns**：`EnvInfo`
+**Returns**: `EnvInfo`
 
 #### `getEnvInfo`
 
@@ -59,7 +59,7 @@ parseEnvInfo(userAgent: string, options?: ParseEnvOptions): EnvInfo
 getEnvInfo(): EnvInfo
 ```
 
-**Returns**：`EnvInfo`
+**Returns**: `EnvInfo`
 
 #### `isBrowser`
 
@@ -67,7 +67,7 @@ getEnvInfo(): EnvInfo
 isBrowser(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isElectron`
 
@@ -75,7 +75,7 @@ isBrowser(): boolean
 isElectron(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isMobile`
 
@@ -83,7 +83,7 @@ isElectron(): boolean
 isMobile(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isIOS`
 
@@ -91,7 +91,7 @@ isMobile(): boolean
 isIOS(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isAndroid`
 
@@ -99,7 +99,7 @@ isIOS(): boolean
 isAndroid(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isWeChat`
 
@@ -107,7 +107,7 @@ isAndroid(): boolean
 isWeChat(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `isStandalone`
 
@@ -115,7 +115,7 @@ isWeChat(): boolean
 isStandalone(): boolean
 ```
 
-**Returns**：`boolean`
+**Returns**: `boolean`
 
 #### `getQueryParam`
 
@@ -128,7 +128,7 @@ getQueryParam(name: string, search?: string): string | null
 | `name`    | `string` | —       | —           |
 | `search?` | `string` | —       | —           |
 
-**Returns**：`string | null`
+**Returns**: `string | null`
 
 ### Type definitions
 
